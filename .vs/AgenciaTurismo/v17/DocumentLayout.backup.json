@@ -1,0 +1,869 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\agenciaturismo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:agenciaturismo.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\auth\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\auth\\logout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\auth\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\auth\\logout.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\auth\\login.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\auth\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\auth\\login.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\accessdenied.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\accessdenied.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\accessdenied.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\data\\agenciaturismocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:data\\agenciaturismocontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:models\\cliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\clientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\clientes\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\models\\cidadedestino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:models\\cidadedestino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\desconto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\desconto.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\logs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\logs.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260407143814_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260407143814_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\models\\pacoteturisticocidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:models\\pacoteturisticocidade.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:models\\reserva.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\models\\pacoteturistico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:models\\pacoteturistico.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\models\\paisdestino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:models\\paisdestino.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\viewnotes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\viewnotes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\viewnotes.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\viewnotes.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\reservavalor.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\reservavalor.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\pacoteturisticodetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\pacoteturisticodetails.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\pacoteturisticodetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\pacoteturisticodetails.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\createcliente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\createcliente.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\createcliente.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\createcliente.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\createpacoteturistico.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\createpacoteturistico.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\createpacoteturistico.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\createpacoteturistico.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\createreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\createreserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\createreserva.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\createreserva.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\capacidadereserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\capacidadereserva.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\capacidadereserva.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\capacidadereserva.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\reservavalor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\reservavalor.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\logs.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\logs.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\pages\\desconto.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:pages\\desconto.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\migrations\\20260408165524_fixdeletedatcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:migrations\\20260408165524_fixdeletedatcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\migrations\\20260408163925_adddeletedatcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:migrations\\20260408163925_adddeletedatcliente.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|c:\\users\\crist\\source\\repos\\agenciaturismo\\migrations\\20260408151217_sqliteinitialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{822280A0-B6AA-4922-9593-49112CA3278A}|AgenciaTurismo.csproj|solutionrelative:migrations\\20260408151217_sqliteinitialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Clientes\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:27:01.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Delete.cshtml.cs",
+              "RelativeToolTip": "Pages\\Clientes\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:34:53.179Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Index.cshtml.cs",
+              "RelativeToolTip": "Pages\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwAYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T15:21:31.008Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AgenciaTurismo.csproj",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\AgenciaTurismo.csproj",
+              "RelativeDocumentMoniker": "AgenciaTurismo.csproj",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\AgenciaTurismo.csproj",
+              "RelativeToolTip": "AgenciaTurismo.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-07T13:48:24.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Logout.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Auth\\Logout.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Logout.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Auth\\Logout.cshtml",
+              "RelativeToolTip": "Pages\\Auth\\Logout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T17:10:19.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Index.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAABMAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T15:21:18.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Logout.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Auth\\Logout.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Logout.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Auth\\Logout.cshtml.cs",
+              "RelativeToolTip": "Pages\\Auth\\Logout.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:10:34.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Edit.cshtml.cs",
+              "RelativeToolTip": "Pages\\Clientes\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:33:36.976Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Details.cshtml.cs",
+              "RelativeToolTip": "Pages\\Clientes\\Details.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:32:41.556Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Clientes\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T21:31:02.493Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAkwB0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T15:27:23.972Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Login.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Auth\\Login.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Login.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Auth\\Login.cshtml",
+              "RelativeToolTip": "Pages\\Auth\\Login.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAkwBwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T17:08:59.434Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Auth\\Login.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Auth\\Login.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Auth\\Login.cshtml.cs",
+              "RelativeToolTip": "Pages\\Auth\\Login.cshtml.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAkwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:09:14.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AccessDenied.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\AccessDenied.cshtml",
+              "RelativeDocumentMoniker": "Pages\\AccessDenied.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\AccessDenied.cshtml",
+              "RelativeToolTip": "Pages\\AccessDenied.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-08T17:12:38.441Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AccessDenied.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\AccessDenied.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\AccessDenied.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\AccessDenied.cshtml.cs",
+              "RelativeToolTip": "Pages\\AccessDenied.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T17:12:42.396Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AgenciaTurismoContext.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Data\\AgenciaTurismoContext.cs",
+              "RelativeDocumentMoniker": "Data\\AgenciaTurismoContext.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Data\\AgenciaTurismoContext.cs",
+              "RelativeToolTip": "Data\\AgenciaTurismoContext.cs",
+              "ViewState": "AgIAAC0AAAAAAAAAAAAgwDoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:55:10.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Index.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Index.cshtml",
+              "RelativeToolTip": "Pages\\Clientes\\Index.cshtml",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwDkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T21:26:59.066Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "20260408165524_FixDeletedAtCliente.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260408165524_FixDeletedAtCliente.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260408165524_FixDeletedAtCliente.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260408165524_FixDeletedAtCliente.cs",
+              "RelativeToolTip": "Migrations\\20260408165524_FixDeletedAtCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T16:55:24.495Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Cliente.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\Cliente.cs",
+              "RelativeDocumentMoniker": "Models\\Cliente.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\Cliente.cs",
+              "RelativeToolTip": "Models\\Cliente.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:38:16.84Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "20260408163925_AddDeletedAtCliente.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260408163925_AddDeletedAtCliente.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260408163925_AddDeletedAtCliente.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260408163925_AddDeletedAtCliente.cs",
+              "RelativeToolTip": "Migrations\\20260408163925_AddDeletedAtCliente.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T16:39:25.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Edit.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Edit.cshtml",
+              "RelativeToolTip": "Pages\\Clientes\\Edit.cshtml",
+              "ViewState": "AgIAABMAAAAAAAAAAADwvx8AAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T21:33:30.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Clientes\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAADwvy4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T21:30:52.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Details.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Details.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Details.cshtml",
+              "RelativeToolTip": "Pages\\Clientes\\Details.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAADwvy4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T21:32:30.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "20260408151217_SQLiteInitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260408151217_SQLiteInitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260408151217_SQLiteInitialCreate.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260408151217_SQLiteInitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260408151217_SQLiteInitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-08T15:12:17.791Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-07T14:00:51.922Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Delete.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Clientes\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Clientes\\Delete.cshtml",
+              "RelativeToolTip": "Pages\\Clientes\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T21:34:46.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Create.cshtml.cs",
+              "RelativeToolTip": "Pages\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T20:26:48.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Create.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Create.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Create.cshtml",
+              "RelativeToolTip": "Pages\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T20:26:48.315Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CidadeDestino.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\CidadeDestino.cs",
+              "RelativeDocumentMoniker": "Models\\CidadeDestino.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\CidadeDestino.cs",
+              "RelativeToolTip": "Models\\CidadeDestino.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:57:00.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Desconto.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Desconto.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Desconto.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Desconto.cshtml",
+              "RelativeToolTip": "Pages\\Desconto.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T15:21:57.51Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Logs.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Logs.cshtml",
+              "RelativeDocumentMoniker": "Pages\\Logs.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Logs.cshtml",
+              "RelativeToolTip": "Pages\\Logs.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T15:44:33.728Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260407143814_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260407143814_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260407143814_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Migrations\\20260407143814_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260407143814_InitialCreate.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAmwBEAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T14:38:14.797Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "PacoteTuristicoCidade.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\PacoteTuristicoCidade.cs",
+              "RelativeDocumentMoniker": "Models\\PacoteTuristicoCidade.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\PacoteTuristicoCidade.cs",
+              "RelativeToolTip": "Models\\PacoteTuristicoCidade.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T14:25:53.635Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "PaisDestino.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\PaisDestino.cs",
+              "RelativeDocumentMoniker": "Models\\PaisDestino.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\PaisDestino.cs",
+              "RelativeToolTip": "Models\\PaisDestino.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:57:38.987Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "PacoteTuristico.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\PacoteTuristico.cs",
+              "RelativeDocumentMoniker": "Models\\PacoteTuristico.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\PacoteTuristico.cs",
+              "RelativeToolTip": "Models\\PacoteTuristico.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T15:20:54.938Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Reserva.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\Reserva.cs",
+              "RelativeDocumentMoniker": "Models\\Reserva.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Models\\Reserva.cs",
+              "RelativeToolTip": "Models\\Reserva.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAmwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:12:28.567Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "PacoteTuristicoDetails.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\PacoteTuristicoDetails.cshtml",
+              "RelativeDocumentMoniker": "Pages\\PacoteTuristicoDetails.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\PacoteTuristicoDetails.cshtml",
+              "RelativeToolTip": "Pages\\PacoteTuristicoDetails.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwC0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T17:53:51.167Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "ViewNotes.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\ViewNotes.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ViewNotes.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\ViewNotes.cshtml",
+              "RelativeToolTip": "Pages\\ViewNotes.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-07T13:27:04.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "CreatePacoteTuristico.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreatePacoteTuristico.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CreatePacoteTuristico.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreatePacoteTuristico.cshtml",
+              "RelativeToolTip": "Pages\\CreatePacoteTuristico.cshtml",
+              "ViewState": "AgIAAAsAAAAAAAAAAIBJwCsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T17:15:50.498Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "CreateCliente.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreateCliente.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CreateCliente.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreateCliente.cshtml",
+              "RelativeToolTip": "Pages\\CreateCliente.cshtml",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAuwBgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T17:39:06.023Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "ViewNotes.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\ViewNotes.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ViewNotes.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\ViewNotes.cshtml.cs",
+              "RelativeToolTip": "Pages\\ViewNotes.cshtml.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAwwFwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T13:27:12.449Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ReservaValor.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\ReservaValor.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\ReservaValor.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\ReservaValor.cshtml.cs",
+              "RelativeToolTip": "Pages\\ReservaValor.cshtml.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAAwwC8AAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T15:59:09.453Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "PacoteTuristicoDetails.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\PacoteTuristicoDetails.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\PacoteTuristicoDetails.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\PacoteTuristicoDetails.cshtml.cs",
+              "RelativeToolTip": "Pages\\PacoteTuristicoDetails.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:55:05.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CreateCliente.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreateCliente.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreateCliente.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreateCliente.cshtml.cs",
+              "RelativeToolTip": "Pages\\CreateCliente.cshtml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:39:44.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "CreatePacoteTuristico.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreatePacoteTuristico.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreatePacoteTuristico.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreatePacoteTuristico.cshtml.cs",
+              "RelativeToolTip": "Pages\\CreatePacoteTuristico.cshtml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAowCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:17:50.313Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CreateReserva.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreateReserva.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CreateReserva.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreateReserva.cshtml.cs",
+              "RelativeToolTip": "Pages\\CreateReserva.cshtml.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAkwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-06T17:12:37.472Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CreateReserva.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreateReserva.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CreateReserva.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CreateReserva.cshtml",
+              "RelativeToolTip": "Pages\\CreateReserva.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-06T17:07:42.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "CapacidadeReserva.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CapacidadeReserva.cshtml",
+              "RelativeDocumentMoniker": "Pages\\CapacidadeReserva.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CapacidadeReserva.cshtml",
+              "RelativeToolTip": "Pages\\CapacidadeReserva.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAuwCQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T16:20:35.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "ReservaValor.cshtml",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\ReservaValor.cshtml",
+              "RelativeDocumentMoniker": "Pages\\ReservaValor.cshtml",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\ReservaValor.cshtml",
+              "RelativeToolTip": "Pages\\ReservaValor.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAuwCoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-05T15:58:58.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Desconto.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Desconto.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Desconto.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Desconto.cshtml.cs",
+              "RelativeToolTip": "Pages\\Desconto.cshtml.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAADwvyoAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T15:22:59.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "CapacidadeReserva.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CapacidadeReserva.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\CapacidadeReserva.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\CapacidadeReserva.cshtml.cs",
+              "RelativeToolTip": "Pages\\CapacidadeReserva.cshtml.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAAuwAgAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T16:20:41.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Logs.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Logs.cshtml.cs",
+              "RelativeDocumentMoniker": "Pages\\Logs.cshtml.cs",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\Pages\\Logs.cshtml.cs",
+              "RelativeToolTip": "Pages\\Logs.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAqwBQAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-05T15:45:16.138Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\crist\\source\\repos\\AgenciaTurismo\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "wwwroot\\css\\site.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-04-05T15:28:02.288Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

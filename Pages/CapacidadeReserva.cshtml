@@ -1,0 +1,37 @@
+﻿@page
+@model AgenciaTurismo.Pages.CapacidadeReservaModel
+@{
+    ViewData["Title"] = "Capacidade da Reserva";
+}
+
+<h1>Controle de Capacidade da Reserva</h1>
+
+<p>
+    Nesta página, o sistema simula reservas para um pacote turístico e dispara
+    o evento <strong>CapacityReached</strong> quando o limite de capacidade é atingido
+    ou quando alguém tenta ultrapassar esse limite.
+</p>
+
+<div class="alert alert-info">
+    <p><strong>Pacote:</strong> @Model.Pacote.Titulo</p>
+    <p><strong>Preço:</strong> @Model.Pacote.Preco.ToString("C")</p>
+    <p><strong>Capacidade máxima:</strong> @Model.Pacote.CapacidadeMaxima</p>
+    <p><strong>Reservas atuais:</strong> @Model.Pacote.ReservasAtuais</p>
+</div>
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="NomeCliente" class="form-label">Nome do cliente:</label>
+        <input asp-for="NomeCliente" class="form-control" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Realizar reserva</button>
+    <a asp-page="/Index" class="btn btn-secondary">Voltar</a>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.Mensagem))
+{
+    <div class="alert alert-success mt-3">
+        @Model.Mensagem
+    </div>
+}

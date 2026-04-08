@@ -1,0 +1,33 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Página Inicial";
+}
+
+<div class="text-center">
+    <h1 class="display-4">Agência de Turismo</h1>
+    <p>Sistema de gerenciamento de pacotes turísticos.</p>
+
+    <p>
+        <a asp-page="/Desconto" class="btn btn-primary">Exercício 1 - Delegate de Desconto</a>
+        <a asp-page="/Logs" class="btn btn-dark">Exercício 2 - Multicast Delegate de Logs</a>
+        <a asp-page="/ReservaValor" class="btn btn-success">Exercício 3 - Func com Lambda</a>
+        <a asp-page="/CapacidadeReserva" class="btn btn-warning">Exercício 4 - Evento de Capacidade</a>
+        <a asp-page="/CreateReserva" class="btn btn-info">Exercício 5.1 - Cadastro de Reserva</a>
+        <a asp-page="/CreatePacoteTuristico" class="btn btn-info">Exercício 5.2 - Cadastro de Pacote</a>
+        <a asp-page="/CreateCliente" class="btn btn-info">Exercício 6 - Cadastro de Cliente</a>
+        <a asp-page="/PacoteTuristicoDetails" asp-route-id="1" class="btn btn-secondary">Exercício 7 - Detalhes Pacote (ID 1)</a>
+        <a asp-page="/ViewNotes" class="btn btn-secondary">Exercício 8 - Sistema de Notas</a>
+        <a asp-page="/Clientes/Index" class="btn btn-success">Exercício 11 - CRUD Clientes (EF)</a>
+        @if (User.Identity.IsAuthenticated)
+        {
+            <form asp-page="/Auth/Logout" method="post" style="display: inline;">
+                <button type="submit" class="btn btn-danger">Logout (@User.Identity.Name)</button>
+            </form>
+        }
+        else
+        {
+            <a asp-page="/Auth/Login" class="btn btn-outline-primary">🔐 Login Admin</a>
+        }
+    </p>
+</div>

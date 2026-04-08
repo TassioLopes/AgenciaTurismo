@@ -1,0 +1,43 @@
+﻿@page
+@model AgenciaTurismo.Pages.ReservaValorModel
+@{
+    ViewData["Title"] = "Valor Final da Reserva";
+}
+
+<h1>Valor Final da Reserva</h1>
+
+<p>
+    Nesta página, o usuário informa a quantidade de participantes e o preço do pacote.
+    O sistema usa <strong>Func com expressão lambda</strong> para calcular o valor final da reserva.
+</p>
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="QuantidadeParticipantes" class="form-label">Quantidade de participantes:</label>
+        <input asp-for="QuantidadeParticipantes" class="form-control" type="number" min="1" />
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="PrecoPacote" class="form-label">Preço do pacote:</label>
+        <input asp-for="PrecoPacote" class="form-control" type="number" step="0.01" min="0.01" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Calcular valor total</button>
+    <a asp-page="/Index" class="btn btn-secondary">Voltar</a>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.MensagemErro))
+{
+    <div class="alert alert-danger mt-3">
+        @Model.MensagemErro
+    </div>
+}
+
+@if (Model.CalculoRealizado)
+{
+    <div class="alert alert-success mt-3">
+        <p><strong>Quantidade de participantes:</strong> @Model.QuantidadeParticipantes</p>
+        <p><strong>Preço do pacote:</strong> @Model.PrecoPacote.ToString("C")</p>
+        <p><strong>Valor total da reserva:</strong> @Model.ValorTotal.ToString("C")</p>
+    </div>
+}

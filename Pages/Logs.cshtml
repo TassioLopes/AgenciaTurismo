@@ -1,0 +1,38 @@
+﻿@page
+@model AgenciaTurismo.Pages.LogsModel
+@{
+    ViewData["Title"] = "Registro de Logs";
+}
+
+<h1>Registro de Logs com Multicast Delegate</h1>
+
+<p>
+    Esta página simula uma operação do sistema, como a criação de uma reserva,
+    e registra a mesma mensagem em três destinos:
+    <strong>console</strong>, <strong>arquivo</strong> e <strong>memória</strong>.
+</p>
+
+<form method="post">
+    <button type="submit" class="btn btn-primary">Simular criação de reserva</button>
+    <a asp-page="/Index" class="btn btn-secondary">Voltar</a>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.MensagemSucesso))
+{
+    <div class="alert alert-success mt-3">
+        @Model.MensagemSucesso
+    </div>
+}
+
+@if (Model.LogsEmMemoria.Count > 0)
+{
+    <div class="mt-4">
+        <h3>Logs em memória</h3>
+        <ul class="list-group">
+            @foreach (var log in Model.LogsEmMemoria)
+            {
+                <li class="list-group-item">@log</li>
+            }
+        </ul>
+    </div>
+}

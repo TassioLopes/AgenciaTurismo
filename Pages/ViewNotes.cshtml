@@ -1,0 +1,43 @@
+﻿@page "{filename?}"
+@model AgenciaTurismo.Pages.ViewNotesModel
+@{
+    ViewData["Title"] = "Sistema de Notas";
+}
+
+<h1>Sistema de Notas</h1>
+
+@if (!string.IsNullOrEmpty(Model.Mensagem))
+{
+    <div class="alert alert-info">@Model.Mensagem</div>
+}
+
+<h3>Criar Nova Nota</h3>
+<form method="post">
+    <div class="mb-3">
+        <label class="form-label">Conteúdo:</label>
+        <textarea name="conteudoNota" class="form-control" rows="4" required></textarea>
+    </div>
+    <button type="submit" class="btn btn-primary">Salvar</button>
+</form>
+
+@if (Model.ArquivosDisponiveis.Any())
+{
+    <h3 class="mt-4">Arquivos:</h3>
+    <ul class="list-group">
+        @foreach (var arquivo in Model.ArquivosDisponiveis)
+        {
+            <li class="list-group-item d-flex justify-content-between">
+                @arquivo
+                <a asp-page="./ViewNotes" asp-route-filename="@arquivo" class="btn btn-sm btn-outline-primary">Ver</a>
+            </li>
+        }
+    </ul>
+}
+
+@if (!string.IsNullOrEmpty(Model.ConteudoArquivo))
+{
+    <h3 class="mt-4">Conteúdo: @Model.NomeArquivoVisualizado</h3>
+    <pre class="bg-light p-3 border rounded">@Model.ConteudoArquivo</pre>
+}
+
+<a asp-page="/Index" class="btn btn-secondary mt-3">Voltar</a>

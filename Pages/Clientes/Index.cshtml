@@ -1,0 +1,60 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Lista de Clientes";
+}
+
+<div class="container-fluid">
+    <div class="row mb-4">
+        <div class="col">
+            <h1 class="display-6">👥 Clientes Cadastrados</h1>
+        </div>
+        <div class="col-auto">
+            <a asp-page="Create" class="btn btn-success">➕ Novo Cliente</a>
+        </div>
+    </div>
+
+    @if (Model.Clientes.Any())
+    {
+        <div class="table-responsive">
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                        <th>Nome</th>
+                        <th>Email</th>
+                        <th>Reservas</th>
+                        <th>Ações</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    @foreach (var cliente in Model.Clientes)
+                    {
+                        <tr>
+                            <td>@cliente.Nome</td>
+                            <td><a href="mailto:@cliente.Email">@cliente.Email</a></td>
+                            <td><span class="badge bg-primary">@cliente.Reservas.Count</span></td>
+                            <td>
+                                <a asp-page="./Details" asp-route-id="@cliente.Id" class="btn btn-sm btn-outline-primary">📄 Detalhes</a>
+                                <a asp-page="./Edit" asp-route-id="@cliente.Id" class="btn btn-sm btn-outline-warning">✏️ Editar</a>
+                                <a asp-page="./Delete" asp-route-id="@cliente.Id" class="btn btn-sm btn-outline-danger">🗑️ Deletar</a>
+                                <a asp-page="./Index" asp-route-showDeleted="true">Mostrar Deletados</a>.
+                            </td>
+                        </tr>
+                    }
+                </tbody>
+            </table>
+        </div>
+    }
+    else
+    {
+        <div class="alert alert-info text-center">
+            <h5>Nenhum cliente cadastrado. <a asp-page="Create">Crie o primeiro!</a></h5>
+        </div>
+    }
+    <div class="mt-3">
+        <a asp-page="./Index" asp-route-showDeleted="@(!Model.ShowDeleted ? "true" : "false")"
+           class="btn btn-sm btn-outline-info">
+            @(Model.ShowDeleted ? "👁️ Mostrar Apenas Ativos" : "🗑️ Mostrar Deletados")
+        </a>
+    </div>
+</div>

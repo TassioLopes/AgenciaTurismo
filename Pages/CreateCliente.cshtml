@@ -1,0 +1,38 @@
+﻿@page
+@model AgenciaTurismo.Pages.CreateClienteModel
+@{
+    ViewData["Title"] = "Criar Cliente";
+}
+
+<h1>Criar Novo Cliente</h1>
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="NovoCliente.Nome" class="form-label">Nome</label>
+        <input asp-for="NovoCliente.Nome" class="form-control" />
+        <span asp-validation-for="NovoCliente.Nome" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NovoCliente.Email" class="form-label">Email</label>
+        <input asp-for="NovoCliente.Email" class="form-control" type="email" />
+        <span asp-validation-for="NovoCliente.Email" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Cadastrar Cliente</button>
+    <a asp-page="/Index" class="btn btn-secondary">Voltar</a>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.MensagemErro))
+{
+    <div class="alert alert-danger mt-3">@Model.MensagemErro</div>
+}
+
+@if (!string.IsNullOrEmpty(Model.MensagemSucesso))
+{
+    <div class="alert alert-success mt-3">@Model.MensagemSucesso</div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

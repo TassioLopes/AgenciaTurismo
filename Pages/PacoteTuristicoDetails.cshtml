@@ -1,0 +1,46 @@
+﻿@page "{id:int}"
+@model AgenciaTurismo.Pages.PacoteTuristicoDetailsModel
+@{
+    ViewData["Title"] = "Detalhes do Pacote Turístico";
+}
+
+<h1>Detalhes do Pacote Turístico</h1>
+
+@if (!string.IsNullOrEmpty(Model.MensagemErro))
+{
+    <div class="alert alert-danger">
+        @Model.MensagemErro
+    </div>
+    <a asp-page="/Index" class="btn btn-secondary">Voltar</a>
+}
+else if (Model.Pacote != null)
+{
+    <div class="card">
+        <div class="card-header">
+            <h2>@Model.Pacote.Titulo</h2>
+        </div>
+        <div class="card-body">
+            <dl class="row">
+                <dt class="col-sm-3">ID:</dt>
+                <dd class="col-sm-9">@Model.Pacote.Id</dd>
+
+                <dt class="col-sm-3">Título:</dt>
+                <dd class="col-sm-9">@Model.Pacote.Titulo</dd>
+
+                <dt class="col-sm-3">Preço:</dt>
+                <dd class="col-sm-9">@Model.Pacote.Preco.ToString("C")</dd>
+
+                <dt class="col-sm-3">Capacidade Máxima:</dt>
+                <dd class="col-sm-9">@Model.Pacote.CapacidadeMaxima</dd>
+
+                <dt class="col-sm-3">Reservas Atuais:</dt>
+                <dd class="col-sm-9">@Model.Pacote.ReservasAtuais</dd>
+
+                <dt class="col-sm-3">Vagas Disponíveis:</dt>
+                <dd class="col-sm-9">@(Model.Pacote.CapacidadeMaxima - Model.Pacote.ReservasAtuais)</dd>
+            </dl>
+        </div>
+    </div>
+
+    <a asp-page="/Index" class="btn btn-secondary mt-3">Voltar</a>
+}

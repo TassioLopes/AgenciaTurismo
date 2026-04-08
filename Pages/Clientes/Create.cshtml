@@ -1,0 +1,47 @@
+﻿@page
+@model AgenciaTurismo.Pages.Clientes.CreateModel
+@{
+    ViewData["Title"] = "Novo Cliente";
+}
+
+<div class="container mt-4">
+    <div class="row justify-content-center">
+        <div class="col-md-6">
+            <div class="card shadow-lg">
+                <div class="card-header bg-success text-white text-center">
+                    <h2>➕ Novo Cliente</h2>
+                </div>
+                <div class="card-body p-4">
+                    <form method="post">
+                        <div class="form-floating mb-3">
+                            <input asp-for="Cliente.Nome" class="form-control @(ViewData.ModelState["Cliente.Nome"]?.Errors.Count > 0 ? "is-invalid" : "")" required minlength="3" />
+                            <label asp-for="Cliente.Nome" class="form-label">Nome Completo</label>
+                            <span asp-validation-for="Cliente.Nome" class="invalid-feedback"></span>
+                        </div>
+                        <div class="form-floating mb-4">
+                            <input asp-for="Cliente.Email" type="email" class="form-control @(ViewData.ModelState["Cliente.Email"]?.Errors.Count > 0 ? "is-invalid" : "")" required />
+                            <label asp-for="Cliente.Email" class="form-label">Email</label>
+                            <span asp-validation-for="Cliente.Email" class="invalid-feedback"></span>
+                        </div>
+                        <div class="d-grid gap-2 d-md-flex justify-content-md-end">
+                            <button type="submit" class="btn btn-success me-md-2">✅ Criar Cliente</button>
+                            <a asp-page="./Index" class="btn btn-secondary">❌ Cancelar</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@if (TempData["Success"] != null)
+{
+    <div class="alert alert-success alert-dismissible fade show mt-3 mx-4" role="alert">
+        @TempData["Success"]
+        <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

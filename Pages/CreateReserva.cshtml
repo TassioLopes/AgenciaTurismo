@@ -1,0 +1,43 @@
+﻿@page
+@model AgenciaTurismo.Pages.CreateReservaModel
+@{
+    ViewData["Title"] = "Criar Reserva";
+}
+
+<h1>Criar Nova Reserva</h1>
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="NovaReserva.NomeCliente" class="form-label">Nome do Cliente</label>
+        <input asp-for="NovaReserva.NomeCliente" class="form-control" />
+        <span asp-validation-for="NovaReserva.NomeCliente" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NovaReserva.DataReserva" class="form-label">Data da Reserva</label>
+        <input asp-for="NovaReserva.DataReserva" class="form-control" type="date" />
+        <span asp-validation-for="NovaReserva.DataReserva" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NovaReserva.PacoteTuristicoId" class="form-label">ID do Pacote</label>
+        <input asp-for="NovaReserva.PacoteTuristicoId" class="form-control" type="number" />
+    </div>
+
+    <button type="submit" class="btn btn-primary">Cadastrar Reserva</button>
+    <a asp-page="/Index" class="btn btn-secondary">Voltar</a>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.MensagemErro))
+{
+    <div class="alert alert-danger mt-3">@Model.MensagemErro</div>
+}
+
+@if (!string.IsNullOrEmpty(Model.MensagemSucesso))
+{
+    <div class="alert alert-success mt-3">@Model.MensagemSucesso</div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

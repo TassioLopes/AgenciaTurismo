@@ -1,0 +1,38 @@
+﻿@page
+@model AgenciaTurismo.Pages.DescontoModel
+@{
+    ViewData["Title"] = "Cálculo de Desconto";
+}
+
+<h1>Cálculo de Desconto</h1>
+
+<p>
+    Nesta página, o usuário informa o preço do pacote turístico e o sistema aplica
+    <strong>10% de desconto</strong> usando um <strong>delegate personalizado</strong>.
+</p>
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="PrecoInformado" class="form-label">Preço do pacote:</label>
+        <input asp-for="PrecoInformado" class="form-control" />
+        <span asp-validation-for="PrecoInformado" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-success">Calcular desconto</button>
+    <a asp-page="/Index" class="btn btn-secondary">Voltar</a>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.MensagemErro))
+{
+    <div class="alert alert-danger mt-3">
+        @Model.MensagemErro
+    </div>
+}
+
+@if (Model.CalculoRealizado)
+{
+    <div class="alert alert-info mt-3">
+        <p><strong>Preço original:</strong> @Model.PrecoOriginalFormatado</p>
+        <p><strong>Preço com 10% de desconto:</strong> @Model.PrecoComDescontoFormatado</p>
+    </div>
+}

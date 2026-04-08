@@ -1,0 +1,47 @@
+﻿@page "{id:int}"
+@model DetailsModel
+@{
+    ViewData["Title"] = "Detalhes do Cliente";
+}
+
+<div class="container">
+    <div class="row">
+        <div class="col-md-8">
+            <div class="card shadow">
+                <div class="card-header bg-primary text-white">
+                    <h2>👤 @Model.Cliente.Nome</h2>
+                </div>
+                <div class="card-body">
+                    <dl class="row">
+                        <dt class="col-sm-3">Email:</dt>
+                        <dd class="col-sm-9"><a href="mailto:@Model.Cliente.Email">@Model.Cliente.Email</a></dd>
+                    </dl>
+                    <hr />
+                    <h5>📋 Reservas (@Model.Cliente.Reservas.Count)</h5>
+                    @if (Model.Cliente.Reservas.Any())
+                    {
+                        <ul class="list-group">
+                            @foreach (var reserva in Model.Cliente.Reservas)
+                            {
+                                <li class="list-group-item d-flex justify-content-between">
+                                    <span>Pacote ID: @reserva.PacoteTuristicoId - @reserva.DataReserva.ToString("dd/MM/yyyy")</span>
+                                    <span class="badge bg-secondary">@reserva.NomeCliente</span>
+                                </li>
+                            }
+                        </ul>
+                    }
+                    else
+                    {
+                        <p class="text-muted">Nenhuma reserva ainda.</p>
+                    }
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="row mt-3">
+        <div class="col">
+            <a asp-page="./Edit" asp-route-id="@Model.Cliente.Id" class="btn btn-warning">✏️ Editar</a>
+            <a asp-page="./Index" class="btn btn-secondary">← Voltar</a>
+        </div>
+    </div>
+</div>

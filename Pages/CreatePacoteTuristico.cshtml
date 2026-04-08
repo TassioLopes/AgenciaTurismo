@@ -1,0 +1,44 @@
+﻿@page
+@model AgenciaTurismo.Pages.CreatePacoteTuristicoModel
+@{
+    ViewData["Title"] = "Criar Pacote Turístico";
+}
+
+<h1>Criar Novo Pacote Turístico</h1>
+
+<form method="post">
+    <div class="mb-3">
+        <label asp-for="NovoPacote.Titulo" class="form-label">Título do Pacote</label>
+        <input asp-for="NovoPacote.Titulo" class="form-control" />
+        <span asp-validation-for="NovoPacote.Titulo" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NovoPacote.Preco" class="form-label">Preço (R$)</label>
+        <input asp-for="NovoPacote.Preco" class="form-control" type="number" step="0.01" />
+        <span asp-validation-for="NovoPacote.Preco" class="text-danger"></span>
+    </div>
+
+    <div class="mb-3">
+        <label asp-for="NovoPacote.CapacidadeMaxima" class="form-label">Capacidade Máxima</label>
+        <input asp-for="NovoPacote.CapacidadeMaxima" class="form-control" type="number" />
+        <span asp-validation-for="NovoPacote.CapacidadeMaxima" class="text-danger"></span>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Cadastrar Pacote</button>
+    <a asp-page="/Index" class="btn btn-secondary">Voltar</a>
+</form>
+
+@if (!string.IsNullOrEmpty(Model.MensagemErro))
+{
+    <div class="alert alert-danger mt-3">@Model.MensagemErro</div>
+}
+
+@if (!string.IsNullOrEmpty(Model.MensagemSucesso))
+{
+    <div class="alert alert-success mt-3">@Model.MensagemSucesso</div>
+}
+
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}
